@@ -15,7 +15,6 @@ PATHS_TO_COPY_FROM_MATCHA = (
     'minecraft/atlases',
     'minecraft/font',
     'minecraft/lang',
-    'minecraft/particles',
     'minecraft/sounds',
     'minecraft/texts',
     'minecraft/sounds.json',
@@ -24,6 +23,10 @@ PATHS_TO_COPY_FROM_MATCHA = (
     'minecraft/textures/gui/title',
     'minecraft/textures/misc',
 
+    # Particles
+    'minecraft/particles/dust.json',
+    'minecraft/textures/particle/effect_0.png',
+
     # Blockstates
     'minecraft/blockstates/bedrock_buster.json',
     'minecraft/blockstates/petrified_oak_slab.json',
@@ -31,9 +34,18 @@ PATHS_TO_COPY_FROM_MATCHA = (
     'minecraft/blockstates/warding_stone.json',
 
     # Overridden block textures
+    'minecraft/textures/block/beetroots_stage0.png',  # Tomatoes
+    'minecraft/textures/block/beetroots_stage1.png',  # Tomatoes
+    'minecraft/textures/block/beetroots_stage2.png',  # Tomatoes
+    'minecraft/textures/block/beetroots_stage3.png',  # Tomatoes
+    'minecraft/textures/entity/chest/ender.png',
+    'minecraft/textures/block/end_portal_frame_eye.png',
+    'minecraft/textures/block/end_portal_frame_side.png',
+    'minecraft/textures/block/end_portal_frame_top.png',
     'minecraft/textures/block/emerald_block.png',  # Block of Obol
-    'minecraft/textures/block/redstone_ore.png',  # Sulfurous Quartz Deposit
-    'minecraft/textures/block/deepslate_redstone_ore.png',  # Sulfur Deposit
+    'minecraft/textures/block/redstone_dust_dot.png',  # Dust that looks like wire
+    'minecraft/textures/block/redstone_dust_line0.png',
+    'minecraft/textures/block/redstone_dust_line1.png',
     'minecraft/textures/block/target_side.png',  # Copper Eye
     'minecraft/textures/block/target_side_on.png',  # Copper Eye
     'minecraft/textures/block/target_top.png',  # Copper Eye
@@ -228,3 +240,6 @@ shutil.make_archive('Matcha Programmer Art', format='zip', root_dir='output')
 with zipfile.ZipFile('Matcha Programmer Art.zip', mode='a', compression=zipfile.ZIP_DEFLATED) as archive:
     for file in ('pack.mcmeta', 'pack.png', 'LICENSE'):
         archive.write(file)
+
+shutil.copy('./Matcha Programmer Art.zip', '/home/kaskader/.local/share/PrismLauncher/instances/Taste of Matcha 1.3/minecraft/resourcepacks/Matcha Programmer Art.zip')
+shutil.rmtree('output')

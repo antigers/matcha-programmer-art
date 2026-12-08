@@ -1,0 +1,6 @@
+{
+  "water_color": "#14559b",
+  "attributes_modifiers": {
+    "minecraft:visual/water_fog_color": "#14559b"
+  }
+}
