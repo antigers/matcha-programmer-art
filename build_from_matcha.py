@@ -4,7 +4,7 @@ import zipfile
 from pathlib import Path
 
 MATCHA_PATH = Path('./matcha-flavoured/')
-MATCHA_ASSETS = MATCHA_PATH / 'MF_resourcepack' / 'assets'
+MATCHA_ASSETS = Path('.') / 'Matcha Flavoured' / 'assets'  # MATCHA_PATH / 'MF_resourcepack' / 'assets'
 MATCHA_PROGRAMMER_ART_ASSETS = Path('assets')
 OUTPUT_ASSETS = Path('./output/assets/')
 OUTPUT_ASSETS.mkdir(parents=True, exist_ok=True)
@@ -20,12 +20,16 @@ PATHS_TO_COPY_FROM_MATCHA = (
     'minecraft/sounds.json',
     'minecraft/textures/environment/celestial',
     'minecraft/textures/font',
-    'minecraft/textures/gui/title',
     'minecraft/textures/misc',
 
+    # Title name
+    'minecraft/textures/gui/title/edition.png',
+    'minecraft/textures/gui/title/minceraft.png',
+    'minecraft/textures/gui/title/minecraft.png',
+
     # Particles
-    'minecraft/particles/dust.json',
-    'minecraft/textures/particle/effect_0.png',
+    'minecraft/particles/dust.json',  # Removed redstone particles
+    'minecraft/textures/particle/effect_0.png',  # Removed redstone particles
 
     # Blockstates
     'minecraft/blockstates/bedrock_buster.json',
@@ -63,6 +67,7 @@ PATHS_TO_COPY_FROM_MATCHA = (
     'minecraft/models/block/petrified_oak_slab_top_1.json',  # Dirt Slab
     'minecraft/models/block/petrified_oak_slab_top_2.json',  # Dirt Slab
     'minecraft/models/block/petrified_oak_slab_top_3.json',  # Dirt Slab
+    'minecraft/models/block/shulker_box.json',  # Brown particles for default sack color
 
     # Overridden item textures
     'minecraft/textures/item/beetroot.png',  # Tomatoes
@@ -74,6 +79,7 @@ PATHS_TO_COPY_FROM_MATCHA = (
     'minecraft/textures/item/emerald.png',  # Obol
     'minecraft/textures/item/ender_eye.png',  # Eye of Ender
     'minecraft/textures/item/ender_pearl.png',  # Stable Void
+    'minecraft/textures/item/glow_ink_sac.png',  # Stable Void
     'minecraft/textures/item/gunpowder.png',  # Sulfur Chunk
     'minecraft/textures/item/netherite_upgrade_smithing_template.png',  # Smithing Upgrade Template
     'minecraft/textures/item/nether_star.png',  # Divine Favor
